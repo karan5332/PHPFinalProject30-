@@ -1,0 +1,93 @@
+/* Import modern Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Full height layout */
+html, body {
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  background-color: #fafafa; /* Softer background */
+  color: #333; /* Better readability */
+}
+
+/* Layout wrapper */
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+header {
+  background-color: #15456a;
+  color: white;
+  padding: 16px;
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Navigation */
+nav {
+  margin: 14px 0;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #15456a;
+  font-size: 1.05rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #0a2c44;
+}
+
+/* Login form */
+.login-form {
+  display: inline-block;
+  margin-left: 10px;
+}
+
+.login-form input {
+  padding: 8px;
+  margin-right: 6px;
+  font-size: 0.95rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.login-form input:focus {
+  outline: none;
+  border-color: #15456a;
+  box-shadow: 0 0 5px rgba(21, 69, 106, 0.3);
+}
+
+/* Main content */
+main {
+  flex: 1;
+  padding: 24px;
+  font-size: 1rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* Sticky footer */
+footer {
+  background-color: #15456a;
+  color: white;
+  text-align: center;
+  padding: 14px;
+  font-size: 0.95rem;
+}
